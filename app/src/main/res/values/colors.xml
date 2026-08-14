@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Warm background palette -->
+    <color name="bgDark">#FFF8F0</color>
+    <color name="bgCard">#FFFFFF</color>
+    <color name="bgCardAlt">#FFF1E0</color>
+    <color name="bgNavBar">#FFFFFF</color>
+
+    <!-- Warm amber/orange primary accent -->
+    <color name="colorPrimary">#F97316</color>
+    <color name="colorPrimaryDark">#EA6A0A</color>
+    <color name="colorAccent">#F97316</color>
+    <color name="greenLight">#5DBF78</color>
+    <color name="greenDim">#EAF7EC</color>
+    <color name="greenNavActive">#3DAB57</color>
+    <color name="greenBadgeBg">#EAF7EC</color>
+
+    <!-- Text -->
+    <color name="textWhite">#2D2010</color>
+    <color name="textGray">#7C6652</color>
+    <color name="textGrayLight">#A08060</color>
+    <color name="textGreen">#3DAB57</color>
+
+    <!-- Warm hero card (CO2 card) -->
+    <color name="cardTealStart">#FFF0DC</color>
+    <color name="cardTealEnd">#FFE4BE</color>
+
+    <!-- Eco score ring -->
+    <color name="ringBg">#F5E6D3</color>
+    <color name="ringGreen">#3DAB57</color>
+    <color name="ringBlue">#3B82F6</color>
+
+    <!-- Streak / Points icon backgrounds (warm tones) -->
+    <color name="iconOrangeBg">#FFF0DC</color>
+    <color name="iconBlueBg">#EBF2FF</color>
+    <color name="iconGreenBg">#EAF7EC</color>
+
+    <!-- River health -->
+    <color name="riverHealthBg">#EAF7EC</color>
+
+    <!-- Badges -->
+    <color name="badgeGreen">#3DAB57</color>
+    <color name="badgeOrange">#F97316</color>
+    <color name="badgeRed">#E05D44</color>
+
+    <!-- Legacy (keep for other activities) -->
+    <color name="colorPrimaryLight">#FB923C</color>
+    <color name="bgLight">#FFF8F0</color>
+    <color name="cardLight">#FFFFFF</color>
+    <color name="cardDark">#FFFFFF</color>
+    <color name="textPrimaryLight">#2D2010</color>
+    <color name="textPrimaryDark">#2D2010</color>
+    <color name="textSecondaryLight">#7C6652</color>
+    <color name="textSecondaryDark">#7C6652</color>
+    <color name="btnGreen">#3DAB57</color>
+    <color name="btnText">#FFFFFF</color>
+    <color name="progressLow">#3DAB57</color>
+    <color name="progressMid">#F97316</color>
+    <color name="progressHigh">#E05D44</color>
+</resources>

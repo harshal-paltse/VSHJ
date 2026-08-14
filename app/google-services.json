@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "1009895567094",
+    "firebase_url": "https://imubai-default-rtdb.firebaseio.com",
+    "project_id": "imubai",
+    "storage_bucket": "imubai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1009895567094:android:d545a783c05fa2010686d7",
+        "android_client_info": {
+          "package_name": "com.example.carboncalculator"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1009895567094-tod6r6c7blf2dgsmgg37mmj3rajs9dtr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAwNf7vt0MmnkTMY5A0dHUIVzZ7gD8IJWQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1009895567094-tod6r6c7blf2dgsmgg37mmj3rajs9dtr.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

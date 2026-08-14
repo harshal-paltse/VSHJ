@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Carbon Calculator</string>
+
+    <!-- Labels -->
+    <string name="label_distance">Distance Traveled (km)</string>
+    <string name="label_electricity">Electricity Usage (Units)</string>
+    <string name="label_fuel">Fuel Consumption (Litres) — Optional</string>
+    <string name="label_transport">Transport Type</string>
+    <string name="label_area">Your Area</string>
+    <string name="hint_distance">e.g. 10</string>
+    <string name="hint_electricity">e.g. 5</string>
+    <string name="hint_fuel">e.g. 3.5 (leave blank if not applicable)</string>
+
+    <!-- Buttons -->
+    <string name="btn_calculate">Calculate Emissions</string>
+    <string name="btn_leaderboard">View Leaderboard</string>
+    <string name="btn_tree_log">Log Planted Trees</string>
+    <string name="btn_dark_mode">Dark Mode</string>
+
+    <!-- Results -->
+    <string name="result_total">Total Emissions: %.2f kg CO2</string>
+    <string name="result_trees">🌳 Plant %.1f tree(s) to offset this yearly.</string>
+    <string name="result_saved">🌟 You saved %.2f kg CO2 vs driving a car!</string>
+
+    <!-- Breakdown -->
+    <string name="breakdown_travel">• Travel:       %.2f kg CO2</string>
+    <string name="breakdown_elec">• Electricity:  %.2f kg CO2</string>
+    <string name="breakdown_fuel">• Fuel:         %.2f kg CO2</string>
+
+    <!-- Badges -->
+    <string name="badge_eco">🏅 Eco Warrior — Low Impact</string>
+    <string name="badge_friend">🥈 Planet Friend — Moderate Impact</string>
+    <string name="badge_heavy">⚠️ Carbon Heavy — High Impact</string>
+
+    <!-- Suggestions -->
+    <string name="suggestions_title">🌱 Eco Suggestions:</string>
+    <string name="suggest_walk">• Try walking or cycling for short trips.</string>
+    <string name="suggest_appliance">• Switch off appliances when not in use.</string>
+    <string name="suggest_ev">• Consider carpooling or switching to an EV.</string>
+    <string name="suggest_led">• Use LED bulbs to cut electricity usage.</string>
+    <string name="suggest_tree">• Plant a tree to help offset your footprint.</string>
+
+    <!-- Validation -->
+    <string name="err_required">Please enter Distance and Electricity usage</string>
+    <string name="err_negative">Values cannot be negative</string>
+    <string name="err_invalid">Invalid input — please enter valid numbers</string>
+
+    <!-- Leaderboard -->
+    <string name="leaderboard_title">🏆 Area Leaderboard</string>
+    <string name="leaderboard_rank">Rank %d</string>
+    <string name="leaderboard_points">%d pts</string>
+    <string name="leaderboard_empty">No entries yet. Be the first!</string>
+    <string name="leaderboard_you">You</string>
+
+    <!-- Tree Log -->
+    <string name="tree_log_title">🌳 Tree Plantation Log</string>
+    <string name="tree_log_hint">Number of trees planted today</string>
+    <string name="tree_log_btn">Log Trees</string>
+    <string name="tree_log_total">Total trees planted: %d</string>
+    <string name="tree_log_reduced">You reduced %.2f kg CO2 so far!</string>
+    <string name="tree_log_badge">🌿 Green Champion</string>
+    <string name="tree_log_err">Please enter a valid number of trees</string>
+
+    <!-- Home screen -->
+    <string name="greeting_morning">Good Morning 🌿</string>
+    <string name="greeting_afternoon">Good Afternoon 🌿</string>
+    <string name="greeting_evening">Good Evening 🌿</string>
+    <string name="label_co2_saved">Total CO₂ Saved</string>
+    <string name="label_today_co2">Today\'s CO₂</string>
+    <string name="label_trees">Trees</string>
+    <string name="label_points">Points</string>
+    <string name="label_streak">Streak</string>
+    <string name="label_days">days</string>
+    <string name="label_badge">Badge</string>
+    <string name="label_tree_goal">🌳 Tree Goal Progress</string>
+    <string name="label_trees_planted">trees planted</string>
+    <string name="label_trees_to_goal">more trees to reach goal</string>
+    <string name="label_goal_reached">🎉 Goal reached! Keep planting!</string>
+    <string name="label_daily_tip">💡 Today\'s Eco Tip</string>
+    <string name="label_river_health">River Health Index</string>
+    <string name="label_tap_details">Tap to view details</string>
+    <string name="label_healthy">Healthy</string>
+    <string name="label_weekly_summary">📊 This Week\'s Summary</string>
+    <string name="label_week_co2">kg CO₂</string>
+    <string name="label_daily_avg">daily avg</string>
+    <string name="label_days_tracked">days tracked</string>
+    <!-- Nav -->
+    <string name="nav_home">Home</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_track">Track</string>
+    <string name="nav_trees">Trees</string>
+    <string name="nav_territory">Territory</string>
+    <string name="nav_ngos">NGOs</string>
+    <string name="nav_profile">Profile</string>
+    <!-- Badges -->
+    <string name="badge_forest_guardian">Forest Guardian</string>
+    <string name="badge_green_champion">Green Champion</string>
+    <string name="badge_eco_warrior">Eco Warrior</string>
+    <string name="badge_tree_planter">Tree Planter</string>
+    <string name="badge_eco_starter">Eco Starter</string>
+
+    <!-- Login / Register -->
+    <string name="app_tagline">Sign in to track your eco journey</string>
+    <string name="label_username">Username</string>
+    <string name="label_password">Password</string>
+    <string name="hint_username">Enter your username</string>
+    <string name="hint_password">Enter your password</string>
+    <string name="btn_sign_in">Sign In</string>
+    <string name="no_account">Don\'t have an account? </string>
+    <string name="go_register">Register</string>
+    <string name="create_account">Create Account</string>
+    <string name="join_eco">Join the eco community</string>
+    <string name="label_full_name">Full Name</string>
+    <string name="hint_full_name">Your name</string>
+    <string name="hint_username_choose">Choose a username</string>
+    <string name="label_area_city">Area / City</string>
+    <string name="hint_password_create">Create a password</string>
+    <string name="label_confirm_password">Confirm Password</string>
+    <string name="hint_confirm_password">Confirm your password</string>
+    <string name="btn_create_account">Create Account</string>
+    <string name="have_account">Already have an account? </string>
+    <string name="go_login">Sign In</string>
+    <!-- Scan -->
+    <string name="scan_title">Waste Detection</string>
+    <string name="scan_subtitle">AI-powered waste classification</string>
+    <string name="scan_prompt">Point camera at waste item</string>
+    <string name="btn_capture">📷  Capture</string>
+    <string name="btn_upload">⬆  Upload</string>
+    <string name="label_not_cleaned">⚠️ Location Not Cleaned</string>
+    <string name="btn_mark_cleaned">✅  Mark as Cleaned</string>
+    <string name="label_emergency_contacts">Emergency Contacts</string>
+    <string name="btn_call">Call</string>
+    <!-- Track -->
+    <string name="track_title">Carbon Tracker</string>
+    <string name="track_subtitle">Calculate your daily footprint</string>
+    <string name="label_today_footprint">Today\'s Footprint</string>
+    <string name="label_last7days">Last 7 Days</string>
+    <string name="label_daily_activities">Daily Activities</string>
+    <string name="label_adjust">Adjust to calculate</string>
+    <string name="label_travel">Travel</string>
+    <string name="label_electricity_act">Electricity</string>
+    <string name="label_meat_meals">Meat Meals</string>
+    <string name="label_water">Water</string>
+    <string name="label_waste">Waste</string>
+    <string name="label_shopping">Shopping</string>
+    <string name="label_digital">Digital</string>
+    <!-- Tree Log -->
+    <string name="treelog_title">🌳 Tree Plantation Log</string>
+    <string name="treelog_subtitle">Plant trees, earn points, save CO₂</string>
+    <string name="btn_capture_tree">📷 Capture Photo</string>
+    <string name="btn_upload_tree">🖼 Upload Photo</string>
+    <string name="btn_log_tree">🌳 Log Tree (+50 pts)</string>
+    <!-- River Monitor -->
+    <string name="river_monitor_title">🌊 River Monitor</string>
+    <string name="river_monitor_subtitle">Live river health &amp; community reports</string>
+    <string name="tab_live_feed">Live Feed</string>
+    <string name="tab_reports">Reports</string>
+    <string name="tab_map">Map</string>
+    <string name="label_river_status">River Status</string>
+    <string name="label_water_quality">Water Quality</string>
+    <string name="label_pollution_level">Pollution Level</string>
+    <string name="label_last_updated">Last updated</string>
+    <string name="label_community_reports">Community Reports</string>
+    <string name="label_no_reports">No reports yet. Be the first to report!</string>
+    <!-- Transport modes -->
+    <string-array name="transport_modes">
+        <item>Car</item>
+        <item>Bike</item>
+        <item>Bus</item>
+    </string-array>
+
+    <!-- Area list -->
+    <string-array name="area_list">
+        <item>Nashik</item>
+        <item>Mumbai</item>
+        <item>Pune</item>
+        <item>Nagpur</item>
+        <item>Delhi</item>
+        <item>Bangalore</item>
+        <item>Other</item>
+    </string-array>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="android:windowBackground">@color/bgDark</item>
+        <item name="android:statusBarColor">@color/colorPrimaryDark</item>
+        <item name="android:textColorPrimary">@color/textWhite</item>
+        <item name="android:textColorSecondary">@color/textGray</item>
+        <item name="editTextStyle">@style/WarmEditText</item>
+    </style>
+
+    <style name="AppTheme.Dark" parent="AppTheme"/>
+
+    <!-- Warm EditText style -->
+    <style name="WarmEditText" parent="Widget.AppCompat.EditText">
+        <item name="android:textColor">@color/textWhite</item>
+        <item name="android:textColorHint">@color/textGray</item>
+        <item name="android:background">@color/bgCardAlt</item>
+    </style>
+</resources>

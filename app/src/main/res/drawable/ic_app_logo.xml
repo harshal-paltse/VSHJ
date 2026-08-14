@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- White background circle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,54m-54,0a54,54 0,1 1,108 0a54,54 0,1 1,-108 0"/>
+
+    <!-- Outer green circle ring -->
+    <path
+        android:strokeColor="#1A5C2A"
+        android:strokeWidth="2.2"
+        android:fillColor="#00000000"
+        android:pathData="M54,8 A46,46 0,1,1 53.9,8"/>
+
+    <!-- Cloud shape (CO2 cloud) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#1A5C2A"
+        android:strokeWidth="1.8"
+        android:pathData="M38,34 Q36,28 42,27 Q43,22 50,23 Q53,18 59,21 Q65,19 67,25 Q73,25 72,31 Q75,32 74,37 Q74,40 70,40 L40,40 Q35,40 35,36 Q35,33 38,34 Z"/>
+
+    <!-- CO2 text inside cloud -->
+    <path
+        android:fillColor="#1A5C2A"
+        android:pathData="M46,29 L46,37 L44,37 L44,29 Z
+                          M48,29 L52,29 Q54,29 54,31 L54,35 Q54,37 52,37 L48,37 Z
+                          M50,31 L50,35 L52,35 L52,31 Z"/>
+    <!-- "2" subscript -->
+    <path
+        android:fillColor="#1A5C2A"
+        android:pathData="M55,35 L58,35 L58,36 L55,36 L55,37 L59,37 L59,36.5 L56,36.5 L56,35.5 L59,35.5 L59,35 L55,35 Z"/>
+
+    <!-- Small green leaf on cloud top-right -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M66,22 Q70,18 72,22 Q70,26 66,22 Z
+                          M67,22 L70,22"/>
+
+    <!-- Calculator body -->
+    <path
+        android:fillColor="#C8E6C9"
+        android:strokeColor="#1A5C2A"
+        android:strokeWidth="1.2"
+        android:pathData="M28,28 L38,28 L38,42 L28,42 Z"/>
+    <!-- Calculator screen -->
+    <path
+        android:fillColor="#A5D6A7"
+        android:pathData="M29.5,29.5 L36.5,29.5 L36.5,33 L29.5,33 Z"/>
+    <!-- Calculator buttons -->
+    <path
+        android:fillColor="#1A5C2A"
+        android:pathData="M30,34.5 L31.5,34.5 L31.5,36 L30,36 Z
+                          M33,34.5 L34.5,34.5 L34.5,36 L33,36 Z
+                          M30,37 L31.5,37 L31.5,38.5 L30,38.5 Z
+                          M33,37 L34.5,37 L34.5,38.5 L33,38.5 Z
+                          M35.5,34.5 L37,34.5 L37,38.5 L35.5,38.5 Z"/>
+
+    <!-- HACKETHONE text (main bold text) -->
+    <!-- H -->
+    <path android:fillColor="#1A5C2A"
+        android:pathData="M20,46 L20,56 L22,56 L22,52 L25,52 L25,56 L27,56 L27,46 L25,46 L25,50 L22,50 L22,46 Z"/>
+    <!-- A -->
+    <path android:fillColor="#1A5C2A"
+        android:pathData="M28,56 L30.5,46 L33,46 L35.5,56 L33.5,56 L33,54 L30.5,54 L30,56 Z
+                          M31,52 L32.5,52 L31.8,48.5 Z"/>
+    <!-- K -->
+    <path android:fillColor="#1A5C2A"
+        android:pathData="M36,46 L36,56 L38,56 L38,52.5 L41,56 L43.5,56 L40,51.5 L43,46 L40.5,46 L38,50.5 L38,46 Z"/>
+    <!-- E -->
+    <path android:fillColor="#1A5C2A"
+        android:pathData="M44,46 L44,56 L50,56 L50,54 L46,54 L46,52 L49.5,52 L49.5,50 L46,50 L46,48 L50,48 L50,46 Z"/>
+    <!-- T -->
+    <path android:fillColor="#1A5C2A"
+        android:pathData="M51,46 L51,48 L53.5,48 L53.5,56 L55.5,56 L55.5,48 L58,48 L58,46 Z"/>
+    <!-- H -->
+    <path android:fillColor="#1A5C2A"
+        android:pathData="M59,46 L59,56 L61,56 L61,52 L64,52 L64,56 L66,56 L66,46 L64,46 L64,50 L61,50 L61,46 Z"/>
+    <!-- Globe O -->
+    <path android:fillColor="#1A5C2A"
+        android:strokeColor="#1A5C2A"
+        android:strokeWidth="0.5"
+        android:pathData="M67,46 A4,5 0,1,1 67.01,46 Z"/>
+    <path android:fillColor="#2196F3"
+        android:pathData="M67,46 A4,5 0,1,1 67.01,46 Z"/>
+    <path android:fillColor="#4CAF50"
+        android:pathData="M65,48 Q67,47 69,48 Q68,50 67,51 Q66,50 65,48 Z"/>
+    <!-- N -->
+    <path android:fillColor="#1A5C2A"
+        android:pathData="M73,46 L73,56 L75,56 L75,49.5 L78,56 L80,56 L80,46 L78,46 L78,52.5 L75,46 Z"/>
+    <!-- E -->
+    <path android:fillColor="#1A5C2A"
+        android:pathData="M81,46 L81,56 L87,56 L87,54 L83,54 L83,52 L86.5,52 L86.5,50 L83,50 L83,48 L87,48 L87,46 Z"/>
+
+    <!-- CO2 CALCULATOR subtitle -->
+    <path android:fillColor="#6A8C3A"
+        android:pathData="M25,58 L83,58 L83,58.5 L25,58.5 Z"/>
+    <path android:fillColor="#6A8C3A"
+        android:pathData="M25,63 L83,63 L83,63.5 L25,63.5 Z"/>
+
+    <!-- Hand holding leaf -->
+    <path
+        android:fillColor="#1A5C2A"
+        android:pathData="M40,78 Q38,75 42,73 Q46,71 50,73 Q54,71 58,73 Q62,75 60,78 Q56,80 54,78 L50,80 L46,78 Q44,80 40,78 Z"/>
+    <!-- Leaf on hand -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M50,65 Q55,60 58,65 Q55,72 50,73 Q45,72 42,65 Q45,60 50,65 Z"/>
+    <path
+        android:strokeColor="#1A5C2A"
+        android:strokeWidth="1"
+        android:fillColor="#00000000"
+        android:pathData="M50,65 L50,73"/>
+
+    <!-- TEAM THE SANKALP text area -->
+    <!-- SNJB text at bottom -->
+    <path android:fillColor="#1A3A6A"
+        android:pathData="M38,90 L38,96 L40,96 L40,93 L43,93 L43,90 Z
+                          M44,90 L44,96 L47,96 Q49,96 49,94 L49,92 Q49,90 47,90 Z
+                          M46,92 L46,94 L47,94 L47,92 Z
+                          M50,90 L50,96 L52,96 L52,90 Z
+                          M53,90 L53,96 L55,96 L55,93 L57,96 L59,96 L57,93 Q59,92 59,90 L57,90 Q57,91.5 55,91.5 L55,90 Z"/>
+
+</vector>

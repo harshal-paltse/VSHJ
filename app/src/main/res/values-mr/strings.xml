@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">कार्बन कॅल्क्युलेटर</string>
+
+    <!-- Labels -->
+    <string name="label_distance">प्रवास केलेले अंतर (किमी)</string>
+    <string name="label_electricity">वीज वापर (युनिट)</string>
+    <string name="label_fuel">इंधन वापर (लिटर) — पर्यायी</string>
+    <string name="label_transport">वाहतुकीचा प्रकार</string>
+    <string name="label_area">तुमचा परिसर</string>
+    <string name="hint_distance">उदा. १०</string>
+    <string name="hint_electricity">उदा. ५</string>
+    <string name="hint_fuel">उदा. ३.५ (लागू नसल्यास रिकामे सोडा)</string>
+
+    <!-- Buttons -->
+    <string name="btn_calculate">उत्सर्जन मोजा</string>
+    <string name="btn_leaderboard">लीडरबोर्ड पहा</string>
+    <string name="btn_tree_log">लावलेली झाडे नोंदवा</string>
+    <string name="btn_dark_mode">डार्क मोड</string>
+
+    <!-- Results -->
+    <string name="result_total">एकूण उत्सर्जन: %.2f किलो CO2</string>
+    <string name="result_trees">🌳 हे वार्षिक भरपाई करण्यासाठी %.1f झाड(े) लावा.</string>
+    <string name="result_saved">🌟 तुम्ही कार चालवण्यापेक्षा %.2f किलो CO2 वाचवले!</string>
+
+    <!-- Breakdown -->
+    <string name="breakdown_travel">• प्रवास:       %.2f किलो CO2</string>
+    <string name="breakdown_elec">• वीज:          %.2f किलो CO2</string>
+    <string name="breakdown_fuel">• इंधन:         %.2f किलो CO2</string>
+
+    <!-- Badges -->
+    <string name="badge_eco">🏅 इको योद्धा — कमी प्रभाव</string>
+    <string name="badge_friend">🥈 पृथ्वी मित्र — मध्यम प्रभाव</string>
+    <string name="badge_heavy">⚠️ कार्बन जड — उच्च प्रभाव</string>
+
+    <!-- Suggestions -->
+    <string name="suggestions_title">🌱 इको सूचना:</string>
+    <string name="suggest_walk">• छोट्या प्रवासासाठी चालणे किंवा सायकल वापरा.</string>
+    <string name="suggest_appliance">• वापर नसताना उपकरणे बंद करा.</string>
+    <string name="suggest_ev">• कारपूलिंग किंवा EV वापरण्याचा विचार करा.</string>
+    <string name="suggest_led">• वीज वाचवण्यासाठी LED बल्ब वापरा.</string>
+    <string name="suggest_tree">• तुमचा कार्बन फूटप्रिंट कमी करण्यासाठी झाड लावा.</string>
+
+    <!-- Validation -->
+    <string name="err_required">कृपया अंतर आणि वीज वापर प्रविष्ट करा</string>
+    <string name="err_negative">मूल्ये ऋण असू शकत नाहीत</string>
+    <string name="err_invalid">अवैध इनपुट — कृपया वैध संख्या प्रविष्ट करा</string>
+
+    <!-- Leaderboard -->
+    <string name="leaderboard_title">🏆 परिसर लीडरबोर्ड</string>
+    <string name="leaderboard_rank">क्रमांक %d</string>
+    <string name="leaderboard_points">%d गुण</string>
+    <string name="leaderboard_empty">अद्याप कोणी नाही. पहिले व्हा!</string>
+    <string name="leaderboard_you">तुम्ही</string>
+
+    <!-- Tree Log -->
+    <string name="tree_log_title">🌳 वृक्षारोपण नोंद</string>
+    <string name="tree_log_hint">आज लावलेल्या झाडांची संख्या</string>
+    <string name="tree_log_btn">झाडे नोंदवा</string>
+    <string name="tree_log_total">एकूण लावलेली झाडे: %d</string>
+    <string name="tree_log_reduced">तुम्ही आतापर्यंत %.2f किलो CO2 कमी केले!</string>
+    <string name="tree_log_badge">🌿 हरित चॅम्पियन</string>
+    <string name="tree_log_err">कृपया झाडांची वैध संख्या प्रविष्ट करा</string>
+
+    <!-- Home screen -->
+    <string name="greeting_morning">शुभ सकाळ 🌿</string>
+    <string name="greeting_afternoon">शुभ दुपार 🌿</string>
+    <string name="greeting_evening">शुभ संध्याकाळ 🌿</string>
+    <string name="label_co2_saved">एकूण CO₂ बचत</string>
+    <string name="label_today_co2">आजचे CO₂</string>
+    <string name="label_trees">झाडे</string>
+    <string name="label_points">गुण</string>
+    <string name="label_streak">सलग दिवस</string>
+    <string name="label_days">दिवस</string>
+    <string name="label_badge">बॅज</string>
+    <string name="label_tree_goal">🌳 झाड लक्ष्य प्रगती</string>
+    <string name="label_trees_planted">झाडे लावली</string>
+    <string name="label_trees_to_goal">अधिक झाडे लक्ष्यापर्यंत</string>
+    <string name="label_goal_reached">🎉 लक्ष्य गाठले! लावत राहा!</string>
+    <string name="label_daily_tip">💡 आजची इको टिप</string>
+    <string name="label_river_health">नदी आरोग्य निर्देशांक</string>
+    <string name="label_tap_details">तपशील पाहण्यासाठी टॅप करा</string>
+    <string name="label_healthy">निरोगी</string>
+    <string name="label_weekly_summary">📊 या आठवड्याचा सारांश</string>
+    <string name="label_week_co2">किलो CO₂</string>
+    <string name="label_daily_avg">दैनिक सरासरी</string>
+    <string name="label_days_tracked">दिवस ट्रॅक केले</string>
+    <!-- Nav -->
+    <string name="nav_home">मुख्यपृष्ठ</string>
+    <string name="nav_scan">स्कॅन</string>
+    <string name="nav_track">ट्रॅक</string>
+    <string name="nav_trees">झाडे</string>
+    <string name="nav_territory">प्रदेश</string>
+    <string name="nav_ngos">NGOs</string>
+    <string name="nav_profile">प्रोफाइल</string>
+    <!-- Badges -->
+    <string name="badge_forest_guardian">वन संरक्षक</string>
+    <string name="badge_green_champion">हरित चॅम्पियन</string>
+    <string name="badge_eco_warrior">इको योद्धा</string>
+    <string name="badge_tree_planter">वृक्षारोपक</string>
+    <string name="badge_eco_starter">इको स्टार्टर</string>
+
+    <!-- Login / Register -->
+    <string name="app_tagline">तुमचा इको प्रवास ट्रॅक करण्यासाठी साइन इन करा</string>
+    <string name="label_username">वापरकर्तानाव</string>
+    <string name="label_password">पासवर्ड</string>
+    <string name="hint_username">तुमचे वापरकर्तानाव प्रविष्ट करा</string>
+    <string name="hint_password">तुमचा पासवर्ड प्रविष्ट करा</string>
+    <string name="btn_sign_in">साइन इन</string>
+    <string name="no_account">खाते नाही? </string>
+    <string name="go_register">नोंदणी करा</string>
+    <string name="create_account">खाते तयार करा</string>
+    <string name="join_eco">इको समुदायात सामील व्हा</string>
+    <string name="label_full_name">पूर्ण नाव</string>
+    <string name="hint_full_name">तुमचे नाव</string>
+    <string name="hint_username_choose">वापरकर्तानाव निवडा</string>
+    <string name="label_area_city">परिसर / शहर</string>
+    <string name="hint_password_create">पासवर्ड तयार करा</string>
+    <string name="label_confirm_password">पासवर्ड पुष्टी करा</string>
+    <string name="hint_confirm_password">पासवर्ड पुन्हा प्रविष्ट करा</string>
+    <string name="btn_create_account">खाते तयार करा</string>
+    <string name="have_account">आधीच खाते आहे? </string>
+    <string name="go_login">साइन इन</string>
+    <!-- Scan -->
+    <string name="scan_title">कचरा ओळख</string>
+    <string name="scan_subtitle">AI-आधारित कचरा वर्गीकरण</string>
+    <string name="scan_prompt">कचऱ्याच्या वस्तूवर कॅमेरा ठेवा</string>
+    <string name="btn_capture">📷  फोटो काढा</string>
+    <string name="btn_upload">⬆  अपलोड करा</string>
+    <string name="label_not_cleaned">⚠️ ठिकाण स्वच्छ केले नाही</string>
+    <string name="btn_mark_cleaned">✅  स्वच्छ म्हणून चिन्हांकित करा</string>
+    <string name="label_emergency_contacts">आपत्कालीन संपर्क</string>
+    <string name="btn_call">कॉल</string>
+    <!-- Track -->
+    <string name="track_title">कार्बन ट्रॅकर</string>
+    <string name="track_subtitle">तुमचा दैनिक फूटप्रिंट मोजा</string>
+    <string name="label_today_footprint">आजचा फूटप्रिंट</string>
+    <string name="label_last7days">मागील ७ दिवस</string>
+    <string name="label_daily_activities">दैनिक क्रियाकलाप</string>
+    <string name="label_adjust">मोजण्यासाठी समायोजित करा</string>
+    <string name="label_travel">प्रवास</string>
+    <string name="label_electricity_act">वीज</string>
+    <string name="label_meat_meals">मांसाहारी जेवण</string>
+    <string name="label_water">पाणी</string>
+    <string name="label_waste">कचरा</string>
+    <string name="label_shopping">खरेदी</string>
+    <string name="label_digital">डिजिटल</string>
+    <!-- Tree Log -->
+    <string name="treelog_title">🌳 वृक्षारोपण नोंद</string>
+    <string name="treelog_subtitle">झाडे लावा, गुण मिळवा, CO₂ वाचवा</string>
+    <string name="btn_capture_tree">📷 फोटो काढा</string>
+    <string name="btn_upload_tree">🖼 फोटो अपलोड करा</string>
+    <string name="btn_log_tree">🌳 झाड नोंदवा (+५० गुण)</string>
+    <!-- River Monitor -->
+    <string name="river_monitor_title">🌊 नदी निरीक्षण</string>
+    <string name="river_monitor_subtitle">थेट नदी आरोग्य आणि समुदाय अहवाल</string>
+    <string name="tab_live_feed">थेट फीड</string>
+    <string name="tab_reports">अहवाल</string>
+    <string name="tab_map">नकाशा</string>
+    <string name="label_river_status">नदीची स्थिती</string>
+    <string name="label_water_quality">पाण्याची गुणवत्ता</string>
+    <string name="label_pollution_level">प्रदूषण पातळी</string>
+    <string name="label_last_updated">शेवटचे अपडेट</string>
+    <string name="label_community_reports">समुदाय अहवाल</string>
+    <string name="label_no_reports">अद्याप कोणताही अहवाल नाही. पहिले व्हा!</string>
+    <!-- Transport modes -->
+    <string-array name="transport_modes">
+        <item>कार</item>
+        <item>बाईक</item>
+        <item>बस</item>
+    </string-array>
+
+    <!-- Area list -->
+    <string-array name="area_list">
+        <item>नाशिक</item>
+        <item>मुंबई</item>
+        <item>पुणे</item>
+        <item>नागपूर</item>
+        <item>दिल्ली</item>
+        <item>बंगळुरू</item>
+        <item>इतर</item>
+    </string-array>
+</resources>
