@@ -2,7 +2,7 @@
   
 # Environmental Sustainability System
 
-### An AI-powered Android app for environmental monitoring, carbon tracking, and community-driven pollution reporting
+### An AI-powered Android app for environmental monitoring, carbon tracking, Waste Detection and community-driven pollution reporting
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![Android](https://img.shields.io/badge/Platform-Android-green.svg)](https://android.com)
