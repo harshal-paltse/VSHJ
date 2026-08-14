@@ -1,6 +1,5 @@
 <div align="center">
-
-# 🌿 CO₂ Carbon Platform
+            
 ## *An Integrated Multimodal Environmental Surveillance & Carbon Emission Quantification Framework for Urban and Riverine Ecosystems*
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
