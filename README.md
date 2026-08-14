@@ -1,8 +1,5 @@
 <div align="center">
-
-<img src="app/src/main/res/drawable/ic_app_logo.xml" alt="App Logo" width="80" />
-
-# 🌿 CO₂ Carbon Platform
+# Environmental Sustainability System
 
 ### An AI-powered Android app for environmental monitoring, carbon tracking, and community-driven pollution reporting
 
