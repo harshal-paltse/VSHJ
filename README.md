@@ -19,7 +19,6 @@
 
 <br/>
 
-*Developed under the SNJB Environmental Monitoring & Carbon Tracking Research Initiative — Nashik, Maharashtra, India*
 
 *IEEE-Compliant Documentation | IPCC AR6 Calibrated | ESA Sentinel-2 Integrated*
 
